@@ -7,6 +7,6 @@ An indicator, not a quote: it shows roughly where the monthly price lands for ea
 - **Dedicated managed and unmanaged:** monthly cost, the GPUs and servers needed, and how many questions a minute they can answer.
 - **Models:** Qwen3.8-27B, gpt-oss-120b, DeepSeek V4.1 Flash, GLM-5.3, MiniMax-M2.5 and GLM-5.3-Flash.
 
-Prices and limits were read from the providers' own price lists on 10 December 2026 and from the DAI pricing workbooks. Capacity per server is estimated from GPU memory and computing power; a load test should confirm it.
+Prices and limits were read from the providers' own price lists on 10 December 2026. Capacity per server is estimated from GPU memory and computing power; a load test should confirm it.
 
 Open `index.html` in a browser. It needs an internet connection only for the fonts.
